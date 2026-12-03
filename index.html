@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="MJ HOUSE — moda esportiva, estilo e personalidade. Encontre sua próxima peça e faça seu pedido pelo WhatsApp.">
+
+    <title>MJ HOUSE | Vista sua paixão</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header class="header">
+        <div class="container header-content">
+
+            <a href="#inicio" class="logo" aria-label="MJ HOUSE - Início">
+                <span class="logo-mj">MJ</span>
+                <span class="logo-house">HOUSE<span>.</span></span>
+            </a>
+
+            <button class="menu-toggle" id="menu-toggle"
+                aria-label="Abrir menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav" id="nav">
+                <a href="#inicio">INÍCIO</a>
+                <a href="#produtos">PRODUTOS</a>
+                <a href="#personalize">PERSONALIZE</a>
+                <a href="#sobre">SOBRE</a>
+            </nav>
+
+            <a href="#" class="header-whatsapp whatsapp-link" target="_blank"
+                rel="noopener noreferrer">
+                <span>FALE CONOSCO</span>
+                <span class="whatsapp-icon">↗</span>
+            </a>
+
+        </div>
+    </header>
+
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero" id="inicio">
+            <div class="hero-overlay"></div>
+
+            <div class="container hero-content">
+
+                <span class="eyebrow">
+                    <span class="eyebrow-line"></span>
+                    MJ HOUSE — SPORTSWEAR
+                </span>
+
+                <h1>
+                    VISTA SUA<br>
+                    <span>PAIXÃO.</span>
+                </h1>
+
+                <p>
+                    Mais que vestir. É representar seu estilo,
+                    sua personalidade e sua paixão pelo esporte.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#produtos" class="btn btn-yellow">
+                        EXPLORAR PRODUTOS <span>↗</span>
+                    </a>
+
+                    <a href="#sobre" class="btn btn-outline">
+                        CONHEÇA A MJ HOUSE
+                    </a>
+                </div>
+
+                <div class="hero-bottom">
+                    <span>ESTILO</span>
+                    <span class="hero-dot"></span>
+                    <span>ATITUDE</span>
+                    <span class="hero-dot"></span>
+                    <span>IDENTIDADE</span>
+                </div>
+
+            </div>
+
+            <div class="hero-number">MJ<span>01</span></div>
+        </section>
+
+
+        <!-- CATEGORIAS -->
+        <section class="categories">
+            <div class="container categories-grid">
+
+                <a href="#produtos" class="category-item" data-category-link="camisas">
+                    <span>01</span>
+                    <strong>CAMISAS</strong>
+                    <span class="category-arrow">↗</span>
+                </a>
+
+                <a href="#produtos" class="category-item" data-category-link="treino">
+                    <span>02</span>
+                    <strong>TREINO</strong>
+                    <span class="category-arrow">↗</span>
+                </a>
+
+                <a href="#produtos" class="category-item" data-category-link="acessorios">
+                    <span>03</span>
+                    <strong>ACESSÓRIOS</strong>
+                    <span class="category-arrow">↗</span>
+                </a>
+
+            </div>
+        </section>
+
+
+        <!-- PRODUTOS -->
+        <section class="products-section section-padding" id="produtos">
+            <div class="container">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">ESCOLHA SEU ESTILO</span>
+                        <h2>NOSSOS <span>PRODUTOS.</span></h2>
+                    </div>
+
+                    <p>
+                        Peças selecionadas para quem vive o esporte
+                        dentro e fora do jogo.
+                    </p>
+                </div>
+
+                <div class="product-controls">
+
+                    <div class="filters" aria-label="Filtrar produtos">
+                        <button class="filter active" data-filter="todos">TODOS</button>
+                        <button class="filter" data-filter="camisas">CAMISAS</button>
+                        <button class="filter" data-filter="treino">TREINO</button>
+                        <button class="filter" data-filter="acessorios">ACESSÓRIOS</button>
+                    </div>
+
+                    <label class="search-box">
+                        <span>⌕</span>
+                        <input type="search" id="product-search"
+                            placeholder="Buscar produto..." aria-label="Buscar produto">
+                    </label>
+
+                </div>
+
+                <div class="products-grid" id="product-grid">
+
+                    <!-- Os produtos serão inseridos pelo JavaScript -->
+
+                </div>
+
+                <p class="no-results" id="no-results" hidden>
+                    Nenhum produto encontrado.
+                </p>
+
+            </div>
+        </section>
+
+
+       
+<!-- PERSONALIZAÇÃO E RECUPERAÇÃO -->
+<section class="services-section" id="personalize">
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-tag">SERVIÇOS MJ HOUSE</span>
+            <h2>PERSONALIZAÇÃO <span>&</span> RESTAURAÇÃO</h2>
+            <p>
+                Dê uma nova identidade à sua camisa ou recupere
+                aquela personalização que está soltando.
+            </p>
+        </div>
+
+        <div class="services-grid">
+
+            <!-- PERSONALIZAÇÃO -->
+            <article class="service-card">
+                <div class="service-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=900&q=85"
+                        alt="Camisa de futebol para personalização"
+                    >
+                </div>
+
+                <div class="service-content">
+                    <span class="service-number">01 / PERSONALIZAÇÃO</span>
+
+                    <h3>SUA CAMISA, SUA IDENTIDADE.</h3>
+
+                    <p>
+                        Personalizamos camisas de diversos times com
+                        nomes, números e detalhes especiais.
+                    </p>
+
+                    <a
+                        href="#"
+                        class="service-button"
+                        data-service="personalizacao"
+                    >
+                        SOLICITAR PERSONALIZAÇÃO
+                    </a>
+                </div>
+            </article>
+
+            <!-- RECUPERAÇÃO -->
+            <article class="service-card">
+                <div class="service-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=900&q=85"
+                        alt="Detalhes de uma camisa de futebol"
+                    >
+                </div>
+
+                <div class="service-content">
+                    <span class="service-number">02 / RESTAURAÇÃO</span>
+
+                    <h3>SUA CAMISA MERECE UMA SEGUNDA CHANCE.</h3>
+
+                    <p>
+                        Recuperamos personalizações que estão soltando,
+                        como nomes, números, patrocinadores e escudos.
+                    </p>
+
+                    <a
+                        href="#"
+                        class="service-button"
+                        data-service="recuperacao"
+                    >
+                        SOLICITAR RECUPERAÇÃO
+                    </a>
+                </div>
+            </article>
+
+        </div>
+
+        <div class="services-note">
+            <p>
+                <strong>Tem uma camisa para recuperar?</strong>
+                Entre em contato e envie uma foto pelo WhatsApp
+                para avaliação.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+
+
+        <!-- SOBRE / DIFERENCIAIS -->
+        <section class="about-section section-padding" id="sobre">
+            <div class="container">
+
+                <div class="about-heading">
+                    <span class="eyebrow">NOSSA IDENTIDADE</span>
+                    <h2>O ESPORTE NÃO É SÓ<br><span>O QUE VOCÊ FAZ.</span></h2>
+                    <p>
+                        É o que você representa. A MJ HOUSE nasce
+                        para conectar estilo, atitude e paixão pelo esporte.
+                    </p>
+                </div>
+
+                <div class="features-grid">
+
+                    <article class="feature">
+                        <span class="feature-number">01</span>
+                        <span class="feature-icon">✦</span>
+                        <h3>IDENTIDADE</h3>
+                        <p>Produtos para expressar seu jeito de ser.</p>
+                    </article>
+
+                    <article class="feature">
+                        <span class="feature-number">02</span>
+                        <span class="feature-icon">◈</span>
+                        <h3>ESTILO</h3>
+                        <p>Esporte e personalidade em cada detalhe.</p>
+                    </article>
+
+                    <article class="feature">
+                        <span class="feature-number">03</span>
+                        <span class="feature-icon">↗</span>
+                        <h3>ATENDIMENTO</h3>
+                        <p>Entre em contato e tire suas dúvidas diretamente.</p>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- CHAMADA WHATSAPP -->
+        <section class="contact-section">
+            <div class="container contact-content">
+
+                <div>
+                    <span class="eyebrow">VAMOS CONVERSAR?</span>
+                    <h2>SEU PRÓXIMO<br><span>ESTILO COMEÇA AQUI.</span></h2>
+                </div>
+
+                <a href="#" class="btn btn-yellow whatsapp-link"
+                    target="_blank" rel="noopener noreferrer">
+                    CHAMAR NO WHATSAPP <span>↗</span>
+                </a>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+    <footer class="footer">
+        <div class="container">
+
+            <div class="footer-main">
+
+                <a href="#inicio" class="logo footer-logo">
+                    <span class="logo-mj">MJ</span>
+                    <span class="logo-house">HOUSE<span>.</span></span>
+                </a>
+
+                <p>
+                    Vista sua paixão.<br>
+                    Viva sua identidade.
+                </p>
+
+                <div class="footer-links">
+                    <a href="#inicio">Início</a>
+                    <a href="#produtos">Produtos</a>
+                    <a href="#personalize">Personalize</a>
+                    <a href="#" class="whatsapp-link" target="_blank"
+                        rel="noopener noreferrer">WhatsApp</a>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <span>© <span id="year"></span> MJ HOUSE. Todos os direitos reservados.</span>
+                <span>ESTILO • ATITUDE • IDENTIDADE</span>
+            </div>
+
+        </div>
+    </footer>
+
+
+    <!-- BOTÃO FLUTUANTE WHATSAPP -->
+    <a href="#" class="floating-whatsapp whatsapp-link"
+        target="_blank" rel="noopener noreferrer"
+        aria-label="Conversar pelo WhatsApp">
+        <span>W</span>
+    </a>
+
+</body>
+</html>
